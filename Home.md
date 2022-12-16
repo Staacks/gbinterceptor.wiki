@@ -1,4 +1,4 @@
 # Compatibily lists
-* [[Game Boy compatibility list]]
+* [[Game Boy compatibility]]
 * [[Host software compatibility]]
 * [[Game compatibility]]
