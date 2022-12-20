@@ -8,7 +8,7 @@ Also check out the compatibility tables for host software (for example OBS) and 
 
 [![Youtube Video: How to order and build the GB Interceptor](https://img.youtube.com/vi/Lg92tVkEE98/0.jpg)](https://youtu.be/Lg92tVkEE98)
 
-The following steps give you an outline of how to prepare the PCB with the cartridge connector. Please also have a look at the readme in the [case folder](https://github.com/Staacks/gbinterceptor/tree/main/case) for instructions on how to add a case.
+The following steps give you an outline of how to prepare the PCB with the cartridge connector. Please also have a look at the [case guides](https://github.com/Staacks/gbinterceptor/wiki#case-options) for instructions on how to add a case.
 
 Also note that the price per unit is reduced significantly if you buy 5 or 10 assembled PCBs at once. For example at JLCPCB buying ten will cost about 25€ per unit (including additional parts and shipping) while buying the minimum of two will easily exceed 100€ before shipping. So, I highly recommend ordering in groups.
 
@@ -18,7 +18,7 @@ You will need the main PCB and its electronic components. Unless you are experie
 
 Additionally, you will need a Game Boy cartridge slot. There are plenty sources online like retro gaming hardware shops, ebay or aliexpress. Make sure that it is the SMD variant with two bumps at the bottom. Here are photos of the correct version:
 
-Remember that you will also need a few parts depending on which case you want to build for your GB Interceptor. For these refer to the [case folder](https://github.com/Staacks/gbinterceptor/tree/main/case) of the repository.
+Remember that you will also need a few parts depending on which case you want to build for your GB Interceptor. For these refer to the [case guides](https://github.com/Staacks/gbinterceptor/wiki#case-options).
 
 ## Soldering the cartridge connector
 
@@ -36,4 +36,4 @@ If for some reason the Interceptor does not show up as a mass storage device or 
 
 ## Next steps
 
-Next follow the [instructions for adding a case](https://github.com/Staacks/gbinterceptor/tree/main/case) and you are ready to go. To use the interceptor, simply connect it to your computer before turning on the Game Boy. It should show up like a regular webcam. Just be aware that not every software can handle the video format of the Interceptor, but in most cases you can then use OBS to convert it for more picky software. Check out the [[Host software compatibility]] list for details.
+Next follow the [instructions for adding your case](https://github.com/Staacks/gbinterceptor/wiki#case-options) and you are ready to go. To use the interceptor, simply connect it to your computer before turning on the Game Boy. It should show up like a regular webcam. Just be aware that not every software can handle the video format of the Interceptor, but in most cases you can then use OBS to convert it for more picky software. Check out the [[Host software compatibility]] list for details.
