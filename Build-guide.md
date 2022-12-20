@@ -6,6 +6,8 @@ Also check out the compatibility tables for host software (for example OBS) and 
 
 # Order and build instructions
 
+The following can be seen in detail in this video:
+
 [![Youtube Video: How to order and build the GB Interceptor](https://img.youtube.com/vi/Lg92tVkEE98/0.jpg)](https://youtu.be/Lg92tVkEE98)
 
 The following steps give you an outline of how to prepare the PCB with the cartridge connector. Please also have a look at the [case guides](https://github.com/Staacks/gbinterceptor/wiki#case-options) for instructions on how to add a case.
