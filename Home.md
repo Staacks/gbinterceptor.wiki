@@ -2,8 +2,8 @@
 * [[Build guide]]
 
 # Case options
-* Minimal case
-* 3d-printed case
+* [[Minimal case]]
+* [[3d-printed case]]
 
 # Compatibily lists
 * [[Game Boy compatibility]]
