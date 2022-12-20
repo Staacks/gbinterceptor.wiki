@@ -1,6 +1,6 @@
 For this cartridge you will need a 3d printer and the following items:
 * Three M2.5x4 skrews with a flat head
-* Three heat-set inserts with the measures M2.5x4x3.5
+* Three heat-set inserts with the measures M2.5x4x3.5 (that is a M2.5 thread with a length of 4mm and an outer diameter of 3.5mm)
 
 You can find the STL files for this case in the [case folder](https://github.com/Staacks/gbinterceptor/tree/main/case). Slice them in your preferred slicer (used Cura with 0.2mm layer height). Be aware that the bottom piece requires supports. I printed it with the text "GB Interceptor" facing downwards, which did not exactly result in beautiful results. If you are confident in removing supports you can rotate it such that the supports are on the inside of the cartridge, but I found it too difficult to remove them without damaging the thin walls.
 
