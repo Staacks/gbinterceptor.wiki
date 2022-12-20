@@ -24,7 +24,7 @@ Additionally, you will need a Game Boy cartridge slot. There are plenty sources 
 
 Remember that you will also need a few parts depending on which case you want to build for your GB Interceptor. For these refer to the [case guides](https://github.com/Staacks/gbinterceptor/wiki#case-options).
 
-And a little suggestion if you are unsure about soldering this connector: If you find a cheap source, you could by a few extra and train by soldering it to the extension board first if you plan to build a case that does not need the extension board.
+And a little suggestion if you are unsure about soldering this connector: If you find a cheap source, you could buy a few extra and train by soldering them to the extension board first if you plan to build a case that does not need the extension board.
 
 ## Soldering the cartridge connector
 
