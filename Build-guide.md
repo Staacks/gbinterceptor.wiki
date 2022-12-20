@@ -28,6 +28,8 @@ Break away the rails and the extension board from the PCBs that you received and
 
 Simply solder all of them starting with the two individual pads that are there for stability. A little flux can help with the 32 pins, especially if you have a rather larger tip on your soldering iron.
 
+**Warning:** If you are not using one of the original two cases, there might be some differences here as the case might use the break-out board. In this case, please refer to the instructions for your case.
+
 ## Uploading the firmware
 
 Simply connect the PCB with your computer with a USB-C cable. The first time it should be recognized as a mass storage device (like a USB stick). Download the .uf2 file from [the latest release](https://github.com/Staacks/gbinterceptor/releases) and simply copy it to the GB Interceptor's folder. It should restart with only the red LED glowing and the blue one staying off. That's it.
