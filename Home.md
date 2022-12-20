@@ -5,7 +5,7 @@
 * [[Minimal case]]
 * [[3d-printed case]]
 
-# Compatibily lists
+# Compatibility lists
 * [[Game Boy compatibility]]
 * [[Host software compatibility]]
 * [[Game compatibility]]
