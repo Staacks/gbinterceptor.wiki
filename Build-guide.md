@@ -18,6 +18,8 @@ You will need the main PCB and its electronic components. Unless you are experie
 
 Additionally, you will need a Game Boy cartridge slot. There are plenty sources online like retro gaming hardware shops, ebay or aliexpress. Make sure that it is the SMD variant with two bumps at the bottom. Here are photos of the correct version:
 
+<img src="https://user-images.githubusercontent.com/15871715/208649966-da1ab9af-cf7e-40db-b750-8955166214e0.jpg" width="250"><img src="https://user-images.githubusercontent.com/15871715/208649972-e5d6bdf3-de0a-486e-a44a-0240fd993186.jpg" width="250">
+
 Remember that you will also need a few parts depending on which case you want to build for your GB Interceptor. For these refer to the [case guides](https://github.com/Staacks/gbinterceptor/wiki#case-options).
 
 ## Soldering the cartridge connector
