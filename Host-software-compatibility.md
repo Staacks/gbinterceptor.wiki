@@ -14,7 +14,7 @@ It seems like every single software is happy to accept the GB Interceptor. Of co
 |--------|------|
 |OBS|Works|
 |VLC|**Error** Seems to have trouble with the format and throws an error.|
-|Zoom|**Freeze** Freezes when trying to use the Interceptor.|
+|Zoom|Works (Note that Zoom tends to hang if the Interceptor does not react properly. Unplugging and reconnecting can help.)|
 
 # MacOS
 USB video class devices are supported and the Interceptor is recognized, but I could not get it to work with any software. I suspect that the USB video class driver is not happy with the exotic combination of video parameters, but this should be worth further investigation.
