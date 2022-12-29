@@ -45,3 +45,5 @@ If for some reason the Interceptor does not show up as a mass storage device or 
 ## Next steps
 
 Next follow the [instructions for adding your case](https://github.com/Staacks/gbinterceptor/wiki#case-options) and you are ready to go. To use the interceptor, simply connect it to your computer before turning on the Game Boy. It should show up like a regular webcam. Just be aware that not every software can handle the video format of the Interceptor, but in most cases you can then use OBS to convert it for more picky software. Check out the [[Host software compatibility]] list for details.
+
+<a href="https://www.buymeacoffee.com/there.oughta.be" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="47" width="174" ></a>
