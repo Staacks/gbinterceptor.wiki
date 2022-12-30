@@ -4,14 +4,14 @@ Following Game Boy models have been tested.
 
 |Model|Status|
 |--|--|
-|Game Boy (Original / DMG)|Works|
-|Game Boy Advance (AGB-001)|Works|
-|Game Boy Advance SP|Works|
-|Game Boy Color|Works|
-|Game Boy Pocket|Works|
+|Game Boy (Original / DMG)|:heavy_check_mark:|
+|Game Boy Advance (AGB-001)|:heavy_check_mark:|
+|Game Boy Advance SP|:heavy_check_mark:|
+|Game Boy Color|:heavy_check_mark:|
+|Game Boy Pocket|:heavy_check_mark:|
 
 # Third party devices
 |Model|Status|
 |--|--|
-|Analogue Pocket|**Not working**, See [#2](https://github.com/Staacks/gbinterceptor/issues/2)|
-|GB Boy Colour|**Not working**, Game runs and Interceptor stays active, but there are heavy graphics glitches|
+|Analogue Pocket|:x:, See [#2](https://github.com/Staacks/gbinterceptor/issues/2)|
+|GB Boy Colour|:x:, Game runs and Interceptor stays active, but there are heavy graphics glitches|
