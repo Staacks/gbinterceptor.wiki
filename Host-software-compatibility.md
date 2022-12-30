@@ -17,9 +17,14 @@ It seems like every single software is happy to accept the GB Interceptor. Of co
 |Zoom|:heavy_check_mark: (Note that Zoom tends to hang if the Interceptor does not react properly. Unplugging and reconnecting can help.)|
 
 # MacOS
-USB video class devices are supported and the Interceptor is recognized, but I could not get it to work with any software. I suspect that the USB video class driver is not happy with the exotic combination of video parameters, but this should be worth further investigation.
 
-Also see [#1](https://github.com/Staacks/gbinterceptor/issues/1)
+|Software|Status|
+|--------|------|
+|Face Time|:heavy_check_mark::warning: (See remark below)|
+|OBS|:heavy_check_mark::warning: (See remark below)|
+|VLC|:heavy_check_mark::warning: (See remark below)|
+
+Works on MacOS since Interceptor firmware 1.0.1. This has been successfully tested on a MacBook Pro with Intel CPU and Ventura 13.1. Unfortunately, the **image is distorted and green on an M2 Macbook Air** and I suspect that it is a bug in the driver for Apple CPUs, probably related to the Interceptors NV12 color format as other cameras work. Also see [#1](https://github.com/Staacks/gbinterceptor/issues/1)
 
 # Android
 USB video class devices are supported when the Android device supports USB OTG (pretty much all devices with USB-C). However, few apps support the video format of the GB Interceptor.
