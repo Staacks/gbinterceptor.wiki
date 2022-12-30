@@ -3,25 +3,25 @@ Only classical games supported. The following have been tested (often only intro
 # Special cartridges
 |Game|Status|
 |--|--|
-|Everdrive GB X5|Works (Interceptor needs at least firmware 1.0.1)|
-|EZ-FLASH Junior| Works|
-|Flash carts (generic)|Works (Generic flash carts to which you write the raw ROM of a game with a programmer)|
-|Game Boy Camera|Works (Short test, no known issues)|
+|Everdrive GB X5|:heavy_check_mark: (Interceptor needs at least firmware 1.0.1)|
+|EZ-FLASH Junior| :heavy_check_mark:|
+|Flash carts (generic)|:heavy_check_mark: (Generic flash carts to which you write the raw ROM of a game with a programmer)|
+|Game Boy Camera|:heavy_check_mark:|
 
 
 # Games
 
 |Game|Status|
 |--|--|
-|Donkey Kong Land|Works (Short test, no known issues)|
-|Donkey Kong Land III|Works (Short test, no known issues)|
-|Kirby's Dream Land|Works (Short test, no known issues)|
-|The Legend of Zelda - Link's Awakening|Works (Short test, no known issues)|
-|Mario's Picross|Works (Short test, no known issues)|
-|Mega Man IV|Works (Short test, no known issues)|
-|Nemesis|Works (Short test, no known issues)|
-|Sagaia|Works (Short test, no known issues)|
-|Super Mario Land|Works (Short test, no known issues)|
-|Super Mario Land 2 - Six Golden Coins|Works (Short test, no known issues)|
-|Super Mario Land 3 - Wario Land|Works (Short test, no known issues)|
-|Tetris|Mostly works (garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game)|
+|Donkey Kong Land|:heavy_check_mark: (Interceptor needs at least firmware 1.0.1)|
+|Donkey Kong Land III|:heavy_check_mark: (Short test, no known issues)|
+|Kirby's Dream Land|:heavy_check_mark: (Short test, no known issues)|
+|The Legend of Zelda - Link's Awakening|:heavy_check_mark: (Some glitches on DMG resolved in Interceptor firmware 1.0.1)|
+|Mario's Picross|:heavy_check_mark: (Short test, no known issues)|
+|Mega Man IV|:heavy_check_mark: (Short test, no known issues)|
+|Nemesis|:heavy_check_mark: (Short test, no known issues)|
+|Sagaia|:heavy_check_mark: (Short test, no known issues)|
+|Super Mario Land|:heavy_check_mark: (Short test, no known issues)|
+|Super Mario Land 2 - Six Golden Coins|:heavy_check_mark: (Short test, no known issues)|
+|Super Mario Land 3 - Wario Land|:heavy_check_mark: (Short test, no known issues)|
+|Tetris|:heavy_check_mark::warning: (garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game)|
