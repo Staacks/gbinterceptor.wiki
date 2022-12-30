@@ -9,6 +9,7 @@ Following Game Boy models have been tested.
 |Game Boy Advance SP|:heavy_check_mark:|
 |Game Boy Color|:heavy_check_mark:|
 |Game Boy Pocket|:heavy_check_mark:|
+|Super Game Boy|:heavy_check_mark:|
 
 # Third party devices
 |Model|Status|
