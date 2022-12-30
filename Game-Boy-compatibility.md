@@ -1,4 +1,4 @@
-Following Game Boy models have been tested.
+Following Game Boy models have been confirmed to work. Note that this is often based only on short feedback by someone with that device.
 
 # Nintendo devices
 
