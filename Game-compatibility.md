@@ -3,8 +3,9 @@ Only classical games supported. The following have been tested (often only intro
 # Special cartridges
 |Game|Status|
 |--|--|
-|Everdrive GB X5|**Needs workaround** The Interceptor cannot yet handle the second boot after a game has been selected and stops at this point. To avoid this problem, plug in the USB cable for the Interceptor when the menu of the Everdrive is already visible on the screen but before you start the game. See [#4](https://github.com/Staacks/gbinterceptor/issues/4)|
-|Flash carts|Works (Generic flash carts to which you write the raw ROM of a game with a programmer)
+|Everdrive GB X5|Works (Interceptor needs at least firmware 1.0.1)|
+|EZ-FLASH Junior| Works|
+|Flash carts (generic)|Works (Generic flash carts to which you write the raw ROM of a game with a programmer)|
 |Game Boy Camera|Works (Short test, no known issues)|
 
 
