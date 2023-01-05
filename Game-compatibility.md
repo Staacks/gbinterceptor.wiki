@@ -3,6 +3,7 @@ Only classical games supported. The following have been tested (often only intro
 # Special cartridges
 |Game|Status|
 |--|--|
+|Blaze Xploder|:x: Game does not even start on the Game Boy (which is weird as the pins are directly connected through the Interceptor, maybe an issue with tolerances of contact geometry?)
 |Everdrive GB X5|:heavy_check_mark: (Interceptor needs at least firmware 1.0.1)|
 |EZ-FLASH Junior| :heavy_check_mark:|
 |Flash carts (generic)|:heavy_check_mark: (Generic flash carts to which you write the raw ROM of a game with a programmer)|
