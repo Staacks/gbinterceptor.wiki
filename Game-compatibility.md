@@ -21,6 +21,7 @@ Only classical games supported. The following have been tested (often only intro
 |Mario's Picross|:heavy_check_mark: (Short test, no known issues)|
 |Mega Man IV|:heavy_check_mark: (Short test, no known issues)|
 |Nemesis|:heavy_check_mark: (Short test, no known issues)|
+|Pokemon Blue Edition|:heavy_check_mark: (Short test, no known issues)|
 |Sagaia|:heavy_check_mark: (Short test, no known issues)|
 |Super Mario Land|:heavy_check_mark: (Short test, no known issues)|
 |Super Mario Land 2 - Six Golden Coins|:heavy_check_mark: (Short test, no known issues)|
