@@ -16,6 +16,7 @@ Only classical games supported. The following have been tested (often only intro
 |--|--|
 |Donkey Kong Land|:heavy_check_mark: (Interceptor needs at least firmware 1.0.1)|
 |Donkey Kong Land III|:heavy_check_mark: (Short test, no known issues)|
+|Fortified Zone|:x: Glitch during intro animation and black screen during game. Needs to be investigated (see [#7](https://github.com/Staacks/gbinterceptor/issues/7))
 |Kirby's Dream Land|:heavy_check_mark: (Short test, no known issues)|
 |The Legend of Zelda - Link's Awakening|:heavy_check_mark: (Some glitches on DMG resolved in Interceptor firmware 1.0.1)|
 |Mario's Picross|:heavy_check_mark: (Short test, no known issues)|
