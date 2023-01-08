@@ -20,9 +20,10 @@ Only classical games supported. The following have been tested (often only intro
 |The Legend of Zelda - Link's Awakening|:heavy_check_mark: (Some glitches on DMG resolved in Interceptor firmware 1.0.1)|
 |Mario's Picross|:heavy_check_mark: (Short test, no known issues)|
 |Mega Man IV|:heavy_check_mark: (Short test, no known issues)|
+|Mega Man Xtreme|:heavy_check_mark::warning: Since this game supports Game Boy Color mode as well as classical Game Boys, it will only work if it is run as a classical game, i.e. on the original Game Boy (DMG), the Game Boy Pocket or the Game Boy Light. If it runs in Color mode (i.e. Game Boy Color and newer), the Interceptor does not support this game.|
 |Nemesis|:heavy_check_mark: (Short test, no known issues)|
 |Pokemon Blue Edition|:heavy_check_mark: (Short test, no known issues)|
-|R-Type DX|:heavy_check_mark::warning: Since this game supports Game Boy Color mode as well as classical Game Boys, it will only work if it is run as a classical game, i.e. on the original Game Boy (DMG), the Game Boy Pocket or the Game Boy Light. If it runs in Color mode (i.e. Game Boy Color and newer), the Interceptor does not support this game.
+|R-Type DX|:heavy_check_mark::warning: Since this game supports Game Boy Color mode as well as classical Game Boys, it will only work if it is run as a classical game, i.e. on the original Game Boy (DMG), the Game Boy Pocket or the Game Boy Light. If it runs in Color mode (i.e. Game Boy Color and newer), the Interceptor does not support this game.|
 |Sagaia|:heavy_check_mark: (Short test, no known issues)|
 |Super Mario Land|:heavy_check_mark: (Short test, no known issues)|
 |Super Mario Land 2 - Six Golden Coins|:heavy_check_mark: (Short test, no known issues)|
