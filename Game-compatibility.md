@@ -8,6 +8,7 @@ Only classical games supported. The following have been tested (often only intro
 |EZ-FLASH Junior| :heavy_check_mark:|
 |Flash carts (generic)|:heavy_check_mark: (Generic flash carts to which you write the raw ROM of a game with a programmer)|
 |Game Boy Camera|:heavy_check_mark:|
+|Game Genie|:heavy_check_mark: (Unless you use a case with the break-out board and a long ribbon cable to place the Genie on a desk, this is mechanically unusable, though.)|
 
 
 # Games
