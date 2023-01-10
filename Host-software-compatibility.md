@@ -31,7 +31,7 @@ USB video class devices are supported when the Android device supports USB OTG (
 
 |Software|Status|
 |--------|------|
-|USB Camera (com.shenyaocn.android.usbcamera)|:heavy_check_mark:|
+|USB Camera (com.shenyaocn.android.usbcamera)|:heavy_check_mark: (Note that this app hangs in version 1.0.1 and 1.0.2 off the Interceptor firmware. This will be fixed in version 1.0.3)|
 |USB Camera Viewer (com.homesoft.usb.camera)|:x: Reports that the format is not supported.|
 |USB OTG camera, Endoscope app (net.usb.usby)|:x: No image|
 
