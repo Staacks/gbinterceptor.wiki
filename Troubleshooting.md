@@ -1,4 +1,9 @@
 <details>
+<summary><b>The Interceptor is not recognized by the computer or software hangs when trying to access it.</b></summary>
+
+Please check that the red LED on the Interceptor is on and the blue one is off (while the Game Boy is turned off). If this is not the case, you should check if the firmware was flashed properly. If indeed only the red light is on and it is still not recognized or software hangs while accessing it, you should try a different USB cable. At this point it is not clear why this matters and maybe this hints at a flaw of the USB design on the current Interceptor PCB, but there have been reports of this being caused by a USB-C-to-USB-A-to-USB-C adapter chain (see [#8](https://github.com/Staacks/gbinterceptor/issues/8)).
+</details>
+<details>
 <summary><b>I can pick the Interceptor in some software, but do not get an image.</b></summary>
 
 If you do not even get the "Waiting for game..." screen, this can have several reasons. Here are some items to check:
