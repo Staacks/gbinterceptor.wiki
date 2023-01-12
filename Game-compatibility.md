@@ -18,7 +18,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Game|Status|
 |--|--|
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x: Tile glitches in Defender, Joust seems ok|
-|Bart Simpson Escape from Camp Deadly|:heavy_check_mark:|
+|Bart Simpson Escape from Camp Deadly|:question: Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
 |Baseball|:heavy_check_mark:|
 |Batman - Return of the Joker|:heavy_check_mark:|
 |Battle Bull|:heavy_check_mark:|
@@ -74,3 +74,4 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Tetris|:heavy_check_mark::warning: Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:|
 |WWF Superstars|:heavy_check_mark:|
+|Zoop|:question: Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
