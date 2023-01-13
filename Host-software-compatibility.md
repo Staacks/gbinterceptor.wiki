@@ -14,6 +14,7 @@ It seems like every single software is happy to accept the GB Interceptor. Of co
 |--------|------|
 |OBS|:heavy_check_mark:|
 |VLC|:x: Seems to have trouble with the format and throws an error.|
+|Windows Camera|:heavy_check_mark: (Interceptor needs at least firmware 1.0.3)|
 |Zoom|:heavy_check_mark: (Note that Zoom tends to hang if the Interceptor does not react properly. Unplugging and reconnecting can help.)|
 
 # MacOS
