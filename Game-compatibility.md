@@ -30,16 +30,16 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Game|Status|Note|
 |--|:--:|--|
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok|
-|Bart Simpson Escape from Camp Deadly|:question:| Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
+|Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
 |Baseball|:heavy_check_mark:||
-|Bases Loaded|:question:| Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
+|Bases Loaded|:heavy_check_mark:||
 |Batman - Return of the Joker|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
 |Battletoads & Double Dragon|:x:| Heavy distortion|
 |Blades of Steel|:heavy_check_mark:||
 |Bubble Bobble|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
-|Daedalian Opus|:question:| Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
+|Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
 |Donkey Kong Land|:heavy_check_mark:||
 |Donkey Kong Land II|:heavy_check_mark:||
@@ -61,7 +61,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Mega Man IV|:heavy_check_mark:| (Short test, no known issues)|
 |Mega Man Xtreme|:heavy_check_mark::rainbow:||
 |Miner 2049|:heavy_check_mark:||
-|Mole Mania|:question:| Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
+|Mole Mania|:heavy_check_mark:||
 |NBA All Star Challenge|:heavy_check_mark:||
 |NBA All Star Challenge 2|:heavy_check_mark:||
 |NBA Jam 99|:heavy_check_mark::rainbow:||
@@ -99,4 +99,4 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
 |WWF Superstars|:heavy_check_mark:||
 |Yoshi|:heavy_check_mark:||
-|Zoop|:question:| Currently discussed in [#9](https://github.com/Staacks/gbinterceptor/issues/9)|
+|Zoop|:heavy_check_mark:||
