@@ -2,17 +2,17 @@ Following Game Boy models have been confirmed to work. Note that this is often b
 
 # Nintendo devices
 
-|Model|Status|
-|--|--|
-|Game Boy (Original / DMG)|:heavy_check_mark:|
-|Game Boy Advance (AGB-001)|:heavy_check_mark:|
-|Game Boy Advance SP|:heavy_check_mark:|
-|Game Boy Color|:heavy_check_mark:|
-|Game Boy Pocket|:heavy_check_mark:|
-|Super Game Boy|:heavy_check_mark:|
+|Model|Status|Note|
+|--|:--:|--|
+|Game Boy (Original / DMG)|:heavy_check_mark:||
+|Game Boy Advance (AGB-001)|:heavy_check_mark:||
+|Game Boy Advance SP|:heavy_check_mark:||
+|Game Boy Color|:heavy_check_mark:||
+|Game Boy Pocket|:heavy_check_mark:||
+|Super Game Boy|:heavy_check_mark:||
 
 # Third party devices
-|Model|Status|
-|--|--|
-|Analogue Pocket|:x:, See [#2](https://github.com/Staacks/gbinterceptor/issues/2)|
-|GB Boy Colour|:x:, Game runs and Interceptor stays active, but there are heavy graphics glitches|
+|Model|Status|Note|
+|--|:--:|--|
+|Analogue Pocket|:x:| See [#2](https://github.com/Staacks/gbinterceptor/issues/2)|
+|GB Boy Colour|:x:| Game runs and Interceptor stays active, but there are heavy graphics glitches|
