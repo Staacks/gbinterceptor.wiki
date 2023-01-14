@@ -46,7 +46,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Donkey Kong Land III|:heavy_check_mark:| (Short test, no known issues)|
 |F-1 Race|:heavy_check_mark:||
 |Fighting Simulator|:heavy_check_mark::warning:| Sprite glitches, but gets fixed on next level|
-|Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:/:x:| Does not work on Game Boy Pocket, but on all other Nintendo systems. (I already ordered a GBP to check.)|
+|Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:||
 |Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
 |Home Alone 2|:heavy_check_mark:||
