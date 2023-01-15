@@ -29,37 +29,58 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 
 |Game|Status|Note|
 |--|:--:|--|
+|A Bug's Life|:heavy_check_mark::rainbow:||
+|Adventure Island 2|:heavy_check_mark:||
+|Alien vs. Predator|:x:|Crash after title screen|
+|Alleyway|:heavy_check_mark:||
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok|
 |Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
 |Baseball|:heavy_check_mark:||
 |Bases Loaded|:heavy_check_mark:||
 |Batman - Return of the Joker|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
+|Battletoads|:x:|Heavy distortion|
 |Battletoads & Double Dragon|:x:| Heavy distortion|
 |Blades of Steel|:heavy_check_mark:||
+|Bo Jackson|:heavy_check_mark:||
+|Bomberman GB|:heavy_check_mark:||
+|Bonk's Adventure|:heavy_check_mark::warning:| Sprite glitches|
 |Bubble Bobble|:heavy_check_mark:||
+|Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
 |Donkey Kong Land|:heavy_check_mark:||
 |Donkey Kong Land II|:heavy_check_mark:||
 |Donkey Kong Land III|:heavy_check_mark:| (Short test, no known issues)|
+|Dragon Warrior|:heavy_check_mark::rainbow:||
+|Duck Tales|:heavy_check_mark:||
 |F-1 Race|:heavy_check_mark:||
 |Fighting Simulator|:heavy_check_mark::warning:| Sprite glitches, but gets fixed on next level|
 |Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:||
 |Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
+|Heiankyu Alien|:heavy_check_mark:||
 |Home Alone 2|:heavy_check_mark:||
 |In your Face|:heavy_check_mark:||
 |James Bond 007|:heavy_check_mark:||
+|Joe & Mac|:heavy_check_mark:||
+|Jungle Strike|:heavy_check_mark:||
 |Ken Griffey Jr. Presents Major League Baseball|:heavy_check_mark:||
+|Killer Instinct|:x:|Crashes shortly after match starts|
 |Kirby's Dream Land|:heavy_check_mark:||
+|Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen|
+|Klax|:heavy_check_mark:||
 |Legend of Zelda - Link's Awakening|:heavy_check_mark:||
+|Malibu Beach Volleyball|:heavy_check_mark:||
+|Marble Madness|:heavy_check_mark:||
 |Mario's Picross|:heavy_check_mark:| (Short test, no known issues)|
 |Mario Land 2|:heavy_check_mark:||
 |Mega Man III|:heavy_check_mark:||
 |Mega Man IV|:heavy_check_mark:| (Short test, no known issues)|
 |Mega Man Xtreme|:heavy_check_mark::rainbow:||
+|Metal Masters|:heavy_check_mark:||
+|Mickey's Dangerous Chase|:heavy_check_mark:||
 |Miner 2049|:heavy_check_mark:||
 |Mole Mania|:heavy_check_mark:||
 |NBA All Star Challenge|:heavy_check_mark:||
@@ -68,35 +89,44 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |NHL Hockey '95|:heavy_check_mark:||
 |Nemesis|:heavy_check_mark:| (Short test, no known issues)|
 |Operation C|:heavy_check_mark:||
+|Pac-Man|:heavy_check_mark:||
 |Pokemon Blue Edition|:heavy_check_mark:||
+|Pokemon Pinball|:heavy_check_mark::rainbow:||
 |Pokemon Red Edition|:heavy_check_mark:||
 |Pokemon Yellow Edition|:heavy_check_mark:||
 |Popeye 2|:heavy_check_mark:||
 |Primal Rage|:heavy_check_mark:||
 |Q Billion|:heavy_check_mark:||
+|Qix|:heavy_check_mark:||
 |R-Type DX|:heavy_check_mark::rainbow:||
+|Radar Mission|:heavy_check_mark:||
 |Rampage|:heavy_check_mark::rainbow:||
 |Ren & Stimpy Show, The - Veediots!|:heavy_check_mark:||
 |Rescue of Princess Blobette|:heavy_check_mark:||
 |Revenge of the Gator|:heavy_check_mark:||
+|Rockman World|:heavy_check_mark:||
 |Rockman World 3|:heavy_check_mark:||
 |Rockman World 4|:heavy_check_mark:||
 |Rockman World 5|:heavy_check_mark:||
 |Sagaia|:heavy_check_mark:| (Short test, no known issues)|
 |Shanghai|:heavy_check_mark:||
 |Samurai Showdown|:x:| Many glitches, especially on status bars|
+|Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
 |Spot|:heavy_check_mark::warning:| Can't see game mode selector, game works fine|
 |Spot - The Cool Adventure|:heavy_check_mark:||
 |Star Wars (Capcom)|:heavy_check_mark:||
 |Street Fighter II|:heavy_check_mark:||
-|Super Mario Land|:heavy_check_mark:| (Short test, no known issues)|
+|Super Mario Land|:heavy_check_mark:||
 |Super Mario Land 2 - Six Golden Coins|:heavy_check_mark:| (Short test, no known issues)|
 |Super Mario Land 3 - Wario Land|:heavy_check_mark:| (Short test, no known issues)|
 |Tecmo Bowl|:heavy_check_mark:||
 |Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. This game uses hblank interrupts that might delay the vblank interrupt. No good strategy to synchronize rendering for this game (yet?).|
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
+|Tetris 2|:x:|Less than half the screen visible|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
+|Ultima - Runes of Virtue II|:heavy_check_mark:||
 |WWF Superstars|:heavy_check_mark:||
+|WWF Superstars II|:heavy_check_mark:||
 |Yoshi|:heavy_check_mark:||
 |Zoop|:heavy_check_mark:||
