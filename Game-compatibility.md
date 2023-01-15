@@ -44,7 +44,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Blades of Steel|:heavy_check_mark:||
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
-|Bonk's Adventure|:heavy_check_mark::warning:| Sprite glitches|
+|Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. A game-specific fix might be possible.|
 |Bubble Bobble|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
@@ -56,7 +56,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Dragon Warrior|:heavy_check_mark::rainbow:||
 |Duck Tales|:heavy_check_mark:||
 |F-1 Race|:heavy_check_mark:||
-|Fighting Simulator|:heavy_check_mark::warning:| Sprite glitches, but gets fixed on next level|
+|Fighting Simulator|:x:| Sprite glitches, probably because the flipped state of sprites is set by bitmasking the gamepad input. A game-specific fix might be possible.|
 |Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:||
 |Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
