@@ -4,6 +4,11 @@
 Please check that the red LED on the Interceptor is on and the blue one is off (while the Game Boy is turned off). If this is not the case, you should check if the firmware was flashed properly. If indeed only the red light is on and it is still not recognized or software hangs while accessing it, you should try a different USB cable. At this point it is not clear why this matters and maybe this hints at a flaw of the USB design on the current Interceptor PCB, but there have been reports of this being caused by a USB-C-to-USB-A-to-USB-C adapter chain (see [#8](https://github.com/Staacks/gbinterceptor/issues/8)).
 </details>
 <details>
+<summary><b>I see the standby screen (in color), but when I start the game it turns gray and the game does not show up.</b></summary>
+
+This is very likely a USB problem. The Interceptor only uses the rp2040's USB1.1 port, which is at its limit when streaming video. It is allowed to send a packet of data every millisecond and it may not miss any of these opportunities or the video stream will break and during the game it is slightly more prone to miss its time slot. Try to plug it into a USB slot that is not shared with other devices, ideally start with one on the back of your PC before trying any at the front or on USB hubs.
+</details>
+<details>
 <summary><b>I can pick the Interceptor in some software, but do not get an image.</b></summary>
 
 If you do not even get the "Waiting for game..." screen, this can have several reasons. Here are some items to check:
