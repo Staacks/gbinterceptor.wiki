@@ -2,8 +2,9 @@
 * [[Build guide]]
 
 # Case options
-* [[Minimal case]]
-* [[3d-printed case]]
+* [[Minimal case]] (From my videos: Simple case based on a repro cartridge)
+* [[3d-printed case]] (From my videos: 3d printed full case)
+* [3d-printed shell for 1.6mm PCB on printables.com](https://www.printables.com/de/model/371833-gb-interceptor-shell-for-16mm-pcb) (A simple 3d-printed Game Boy shell by @remy with a thinner bottom to work with 1.6mm PCBs instead of the usual 1mm.)
 
 # Compatibility lists
 * [[Game Boy compatibility]]
