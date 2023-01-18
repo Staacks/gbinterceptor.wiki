@@ -29,3 +29,7 @@ This indicates that the Interceptor was not able to follow the game's instructio
 <summary><b>The image is mirrored</b></summary>
 You are probably viewing the image in the selfie-preview of a video call software (Discord, Zoom, FaceTime etc.). These mirror the image because it feels more comfortable for most users if their preview behaves like viewing themselves in a mirror. Some software allows you to disable this feature, but in all cases other users in the video conference should see your image correctly.
 </details>
+<details>
+<summary><b>My Game Boy does not start and there is a buzzing sound from the speaker</b></summary>
+This has been observed for low batteries in combination with games that use a BA6129 supervisor chip. These are "Ultima Runes of Virtue II", "Top ranking tennis" and some copies of Zelda and Mario 2. The supervisor chip seems to oscillate between its "Game Boy running" and "Voltage too low to run" state. It is not entirely clear how the Interceptor influences this, but the issue is resolved by replacing the batteries with fresh ones. (See <a href="https://github.com/Staacks/gbinterceptor/issues/9#issuecomment-1384529161">this comment</a> and the following tests and discussion for details.)
+</details>
