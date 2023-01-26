@@ -31,7 +31,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |--|:--:|--|
 |A Bug's Life|:heavy_check_mark::rainbow:||
 |Adventure Island 2|:heavy_check_mark:||
-|Alien vs. Predator|:x:|Crash after title screen. This game does not do an immediate return after a DMA transfer, but continues to run from RAM for a while. This will require a game-specific fix to immediately resynchronize after DMA.|
+|Alien vs. Predator|:x:|Crash after title screen. This game does not do an immediate return after a DMA transfer, but continues to run from RAM for a while. Will be fixed in 1.1.0.|
 |Alleyway|:heavy_check_mark:||
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok|
 |Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
@@ -44,7 +44,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Blades of Steel|:heavy_check_mark:||
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
-|Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. A game-specific fix might be possible.|
+|Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. Will be fixed in 1.1.0.|
 |Bubble Bobble|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
@@ -53,6 +53,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Donkey Kong Land|:heavy_check_mark:||
 |Donkey Kong Land II|:heavy_check_mark:||
 |Donkey Kong Land III|:heavy_check_mark:| (Short test, no known issues)|
+|Dr. Mario|:x:|Level layout is messed up when starting the game. This is due to direct randomization from the div register and not fixable until the Intercept can emulate the div register perfectly.|
 |Dragon Warrior|:heavy_check_mark::rainbow:||
 |Duck Tales|:heavy_check_mark:||
 |F-1 Race|:heavy_check_mark:||
@@ -113,6 +114,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Samurai Showdown|:x:| Many glitches, especially on status bars|
 |Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
+|Solar Striker|:heavy_check_mark:||
 |Spot|:heavy_check_mark::warning:| Can't see game mode selector, game works fine|
 |Spot - The Cool Adventure|:heavy_check_mark:||
 |Star Wars (Capcom)|:heavy_check_mark:||
@@ -125,6 +127,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
 |Tetris 2|:x:|Less than half the screen visible|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
+|Tom & Jerry - Frantic Antics|:heavy_check_mark:||
 |Ultima - Runes of Virtue II|:heavy_check_mark:||
 |WWF Superstars|:heavy_check_mark:||
 |WWF Superstars II|:heavy_check_mark:||
