@@ -124,7 +124,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Super Mario Land 2 - Six Golden Coins|:heavy_check_mark:| (Short test, no known issues)|
 |Super Mario Land 3 - Wario Land|:heavy_check_mark:| (Short test, no known issues)|
 |Tecmo Bowl|:heavy_check_mark:||
-|Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. This game uses hblank interrupts that might delay the vblank interrupt. No good strategy to synchronize rendering for this game (yet?).|
+|Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. Will be fixed in 1.1.0.|
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
 |Tetris 2|:x:|Less than half the screen visible|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
