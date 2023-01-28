@@ -72,7 +72,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Ken Griffey Jr. Presents Major League Baseball|:heavy_check_mark:||
 |Killer Instinct|:x:|Crashes shortly after match starts|
 |Kirby's Dream Land|:heavy_check_mark:||
-|Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen|
+|Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen. Will be fixed in 1.1.0|
 |Klax|:heavy_check_mark:||
 |Legend of Zelda - Link's Awakening|:heavy_check_mark:||
 |Malibu Beach Volleyball|:heavy_check_mark:||
