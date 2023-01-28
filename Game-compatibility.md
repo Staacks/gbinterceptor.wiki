@@ -39,8 +39,9 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bases Loaded|:heavy_check_mark:||
 |Batman - Return of the Joker|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
-|Battletoads|:x:|Heavy distortion|
-|Battletoads & Double Dragon|:x:| Heavy distortion|
+|Battletoads|:x:|Heavy distortion, will be fixed in 1.1.0|
+|Battletoads & Double Dragon|:x:| Heavy distortion, will be fixed in 1.1.0|
+|Battletoads in Ragnarok's World|:x:| Heavy distortion, will be fixed in 1.1.0|
 |Blades of Steel|:heavy_check_mark:||
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
