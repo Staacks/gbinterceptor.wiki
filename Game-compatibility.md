@@ -49,7 +49,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bubble Bobble|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
-|Chase H.Q.|:x:|Street Tiles have a repeating glitch pattern.|
+|Chase H.Q.|:x:|Street Tiles have a repeating glitch pattern. Will be fixed in 1.1.0|
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
 |Donkey Kong Land|:heavy_check_mark:||
