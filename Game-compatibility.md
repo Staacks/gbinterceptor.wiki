@@ -33,7 +33,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Adventure Island 2|:heavy_check_mark:||
 |Alien vs. Predator|:x:|Crash after title screen. This game does not do an immediate return after a DMA transfer, but continues to run from RAM for a while. Will be fixed in 1.1.0.|
 |Alleyway|:heavy_check_mark:||
-|Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok|
+|Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok. Will be fixed in 1.1.0.|
 |Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
 |Baseball|:heavy_check_mark:||
 |Bases Loaded|:heavy_check_mark:||
