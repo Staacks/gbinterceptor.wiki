@@ -70,7 +70,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Joe & Mac|:heavy_check_mark:||
 |Jungle Strike|:heavy_check_mark:||
 |Ken Griffey Jr. Presents Major League Baseball|:heavy_check_mark:||
-|Killer Instinct|:x:|Crashes shortly after match starts|
+|Killer Instinct|:x:|Crashes shortly after match starts. Will be fixed in 1.1.0|
 |Kirby's Dream Land|:heavy_check_mark:||
 |Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen. Will be fixed in 1.1.0|
 |Klax|:heavy_check_mark:||
