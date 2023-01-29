@@ -127,7 +127,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Tecmo Bowl|:heavy_check_mark:||
 |Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. Will be fixed in 1.1.0.|
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
-|Tetris 2|:x:|Less than half the screen visible|
+|Tetris 2|:x:|Screen mostly invisible. Will be fixed in 1.1.0|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
 |Tom & Jerry - Frantic Antics|:heavy_check_mark:||
 |Ultima - Runes of Virtue II|:heavy_check_mark:||
