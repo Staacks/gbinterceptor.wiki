@@ -113,7 +113,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Rockman World 5|:heavy_check_mark:||
 |Sagaia|:heavy_check_mark:| (Short test, no known issues)|
 |Shanghai|:heavy_check_mark:||
-|Samurai Showdown|:x:| Many glitches, especially on status bars|
+|Samurai Showdown|:x:| Many glitches, especially on status bars. Will be fixed in 1.1.0.|
 |Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
