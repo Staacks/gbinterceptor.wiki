@@ -29,15 +29,26 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 
 |Game|Status|Note|
 |--|:--:|--|
+|4-in-1 Fun Pak|:heavy_check_mark:||
+|4-in-1 Fun Pak Volume II|:heavy_check_mark:||
 |A Bug's Life|:heavy_check_mark::rainbow:||
-|Adventure Island 2|:heavy_check_mark:||
+|Addams Family, The|:heavy_check_mark:||
+|Addams Family: Pugsley's Scavenger Hunt, The|:heavy_check_mark:||
+|Adventure Island|:heavy_check_mark:||
+|Adventure Island 2: Aliens in Paradise|:heavy_check_mark:||
+|Adventures of Rocky and Bullwinkle and Friends, The|:heavy_check_mark:||
+|Adventures of Lolo|:heavy_check_mark::warning:|Some cutscenes do not play properly on DMG.|
 |Alien vs. Predator|:x:|Crash after title screen. This game does not do an immediate return after a DMA transfer, but continues to run from RAM for a while. Will be fixed in 1.1.0.|
 |Alleyway|:heavy_check_mark:||
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok. Will be fixed in 1.1.0.|
+|Asteroids|:heavy_check_mark:||
+|Balloon Kid|:heavy_check_mark::warning:|Balloon kid and other characters do not display correctly on GBC|
 |Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
 |Baseball|:heavy_check_mark:||
 |Bases Loaded|:heavy_check_mark:||
-|Batman - Return of the Joker|:heavy_check_mark:||
+|Batman: Return of the Joker|:heavy_check_mark:||
+|Batman: The Animated Series|:heavy_check_mark::warning:|Rolling black bars on cut scenes between levels|
+|Battle Arena Toshinden|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
 |Battletoads|:x:|Heavy distortion, will be fixed in 1.1.0|
 |Battletoads & Double Dragon|:x:| Heavy distortion, will be fixed in 1.1.0|
@@ -47,52 +58,96 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bomberman GB|:heavy_check_mark:||
 |Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. Will be fixed in 1.1.0.|
 |Bubble Bobble|:heavy_check_mark:||
+|Bubble Bobble Part 2|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
+|Bugs Bunny Crazy Castle 2|:heavy_check_mark:||
+|Bust-A-Move 2: Arcade Edition|:heavy_check_mark::warning:|Bonus score can some times display as hex code|
+|Castlevania II: Belmont's Revenge|:heavy_check_mark:||
+|Castlevania Legends|:heavy_check_mark:||
+|Castlevania: The Adventure|:heavy_check_mark::warning:|Sprite issues while climbing|
 |Chase H.Q.|:x:|Street Tiles have a repeating glitch pattern. Will be fixed in 1.1.0|
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
+|Donkey Kong|:heavy_check_mark:||
 |Donkey Kong Land|:heavy_check_mark:||
 |Donkey Kong Land II|:heavy_check_mark:||
 |Donkey Kong Land III|:heavy_check_mark:| (Short test, no known issues)|
+|Double Dragon|:heavy_check_mark:|Only 1P mode tested|
+|Double Dragon 3: The Arcade Game|:heavy_check_mark:|Only 1P mode tested|
+|Double Dragon II|:heavy_check_mark:|Only 1P mode tested|
+|Dr. Franken|:x:|Immediate crash|
 |Dr. Mario|:x:|Level layout is messed up when starting the game. This is due to direct randomization from the div register and not fixable until the Intercept can emulate the div register perfectly.|
 |Dragon Warrior|:heavy_check_mark::rainbow:||
 |Duck Tales|:heavy_check_mark:||
 |F-1 Race|:heavy_check_mark:||
 |Fighting Simulator|:x:| Sprite glitches, probably because the flipped state of sprites is set by bitmasking the gamepad input. A game-specific fix might be possible. Will be fixed in 1.1.0.|
 |Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:||
+|Final Fantasy Legend II|:heavy_check_mark:||
+|Final Fantasy Legend III|:heavy_check_mark:||
+|Final Fantasy Legend, The|:heavy_check_mark:||
+|Flash, The|:heavy_check_mark:||
 |Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
+|George Foreman's KO Boxing|:heavy_check_mark:||
+|Golf|:x:|Numbers will display incorrectly and the ball will act erratic in flight|
+|Gremlins 2: The New Batch|:heavy_check_mark:||
 |Heiankyu Alien|:heavy_check_mark:||
+|High Stakes Gambling|:heavy_check_mark:||
 |Home Alone 2|:heavy_check_mark:||
+|Hunchback of Notre Dame, The|:heavy_check_mark:||
 |In your Face|:heavy_check_mark:||
+|InfoGenius Productivity Pak: Spell Checker and Calculator|:heavy_check_mark:||
+|Ishido: The Way of Stones|:heavy_check_mark:||
 |James Bond 007|:heavy_check_mark:||
+|Jeopardy! Teen Tournament|:x:|A lot of screen flickering and distortion|
 |Joe & Mac|:heavy_check_mark:||
+|Judge Dredd|:heavy_check_mark:||
 |Jungle Strike|:heavy_check_mark:||
+|Jurassic Park|:heavy_check_mark:||
 |Ken Griffey Jr. Presents Major League Baseball|:heavy_check_mark:||
+|Kid Dracula|:heavy_check_mark::warning:|Inventory screen only flahes quickly on the Game Boy Pocket|
+|Kid Icarus: Of Myths and Monsters|:heavy_check_mark:||
 |Killer Instinct|:x:|Crashes shortly after match starts. Will be fixed in 1.1.0|
 |Kirby's Dream Land|:heavy_check_mark:||
 |Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen. Will be fixed in 1.1.0|
+|Kirby's Pinball Land|:heavy_check_mark:/:x:|On the GBP it only refreshes occassionally when switching screens|
 |Klax|:heavy_check_mark:||
 |Legend of Zelda - Link's Awakening|:heavy_check_mark:||
+|Lion King, The|:heavy_check_mark:||
+|Loops|:heavy_check_mark:||
 |Malibu Beach Volleyball|:heavy_check_mark:||
 |Marble Madness|:heavy_check_mark:||
 |Mario's Picross|:heavy_check_mark:| (Short test, no known issues)|
 |Mario Land 2|:heavy_check_mark:||
+|Mega Man II|:heavy_check_mark:||
 |Mega Man III|:heavy_check_mark:||
-|Mega Man IV|:heavy_check_mark:| (Short test, no known issues)|
+|Mega Man IV|:heavy_check_mark:||
+|Mega Man V|:heavy_check_mark:||
 |Mega Man Xtreme|:heavy_check_mark::rainbow:||
+|Mega Man: Dr. Wily's Revenge|:heavy_check_mark:||
+|Megalit|:heavy_check_mark:||
 |Metal Masters|:heavy_check_mark:||
+|Metroid II: Return of Samus|:heavy_check_mark:||
 |Mickey's Dangerous Chase|:heavy_check_mark:||
 |Miner 2049|:heavy_check_mark:||
 |Mole Mania|:heavy_check_mark:||
+|Mortal Kombat|:heavy_check_mark:||
+|Mortal Kombat 3|:heavy_check_mark:||
+|Mortal Kombat II|:heavy_check_mark:||
+|Mortal Kombat & Mortal Kombat II|:heavy_check_mark:||
+|Motocross Maniacs|:heavy_check_mark:||
+|Ms. Pac-Man|:heavy_check_mark:||
 |NBA All Star Challenge|:heavy_check_mark:||
 |NBA All Star Challenge 2|:heavy_check_mark:||
 |NBA Jam 99|:heavy_check_mark::rainbow:||
+|Nemesis|:heavy_check_mark:||
+|NFL Quarterback Club 96|:heavy_check_mark:||
 |NHL Hockey '95|:heavy_check_mark:||
-|Nemesis|:heavy_check_mark:| (Short test, no known issues)|
+|Ninja Boy 2|:heavy_check_mark:||
 |Operation C|:heavy_check_mark:||
 |Pac-Man|:heavy_check_mark:||
+|Paperboy|:heavy_check_mark:||
 |Pokemon Blue Edition|:heavy_check_mark:||
 |Pokemon Pinball|:heavy_check_mark::rainbow:||
 |Pokemon Red Edition|:heavy_check_mark:||
@@ -107,6 +162,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Ren & Stimpy Show, The - Veediots!|:heavy_check_mark:||
 |Rescue of Princess Blobette|:heavy_check_mark:||
 |Revenge of the Gator|:heavy_check_mark:||
+|Robin Hood: Prince of Thieves|:heavy_check_mark:||
 |Rockman World|:heavy_check_mark:||
 |Rockman World 3|:heavy_check_mark:||
 |Rockman World 4|:heavy_check_mark:||
@@ -114,24 +170,42 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Sagaia|:heavy_check_mark:| (Short test, no known issues)|
 |Shanghai|:heavy_check_mark:||
 |Samurai Showdown|:x:| Many glitches, especially on status bars. Will be fixed in 1.1.0.|
-|Smurfs, The|:heavy_check_mark:||
+|Shaq Fu|:heavy_check_mark:||
+|Smurfs, The|:heavy_check_mark::warning:|Minor flickering lines|
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
-|Spot|:heavy_check_mark::warning:| Can't see game mode selector, game works fine|
-|Spot - The Cool Adventure|:heavy_check_mark:||
+|Solitaire FunPak|:heavy_check_mark:||
+|Spider-Man and the X-Men in Arcade's Revenge|:heavy_check_mark:||
+|Spot: The Cool Adventure|:heavy_check_mark:||
+|Spot: The Video Game|:heavy_check_mark::warning:| Can't see game mode selector, game works fine|
 |Star Wars (Capcom)|:heavy_check_mark:||
+|Star Wars: The Empire Strikes Back|:heavy_check_mark:||
+|Stargate|:heavy_check_mark:||
 |Street Fighter II|:heavy_check_mark:||
 |Super Mario Land|:heavy_check_mark:||
-|Super Mario Land 2 - Six Golden Coins|:heavy_check_mark:| (Short test, no known issues)|
-|Super Mario Land 3 - Wario Land|:heavy_check_mark:| (Short test, no known issues)|
+|Super Mario Land 2 - Six Golden Coins|:heavy_check_mark:||
+|Super Off Road|:heavy_check_mark:||
+|Super R.C. Pro-Am|:heavy_check_mark:||
+|Super Scrabble|:x:|Letters and pieces don't correctly display|
+|T2: The Arcade Game|:heavy_check_mark:||
+|Tasmania Story|:heavy_check_mark:||
 |Tecmo Bowl|:heavy_check_mark:||
 |Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. Will be fixed in 1.1.0.|
+|Tennis|:heavy_check_mark:||
+|Terminator 2: Judgment Day|:heavy_check_mark:||
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
+|Tetris Attack|:heavy_check_mark:||
 |Tetris 2|:x:|Screen mostly invisible. Will be fixed in 1.1.0|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
+|Tiny Toon Adventures: Babs' Big Break|:x:|Will randomly crash toward the end of the first level|
 |Tom & Jerry - Frantic Antics|:heavy_check_mark:||
-|Ultima - Runes of Virtue II|:heavy_check_mark:||
+|Ultima: Runes of Virtue|:heavy_check_mark:||
+|Ultima: Runes of Virtue II|:heavy_check_mark:||
+|Ultra Golf|:heavy_check_mark:||
+|Wario Land II|:heavy_check_mark:||
+|Wario Land: Super Mario Land 3|:heavy_check_mark:||
 |WWF Superstars|:heavy_check_mark:||
 |WWF Superstars II|:heavy_check_mark:||
 |Yoshi|:heavy_check_mark:||
+|Yoshi's Cookie|:heavy_check_mark:||
 |Zoop|:heavy_check_mark:||
