@@ -65,7 +65,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bust-A-Move 2: Arcade Edition|:heavy_check_mark::warning:|Bonus score can some times display as hex code|
 |Castlevania II: Belmont's Revenge|:heavy_check_mark:||
 |Castlevania Legends|:heavy_check_mark:||
-|Castlevania: The Adventure|:heavy_check_mark::warning:|Sprite issues while climbing|
+|Castlevania: The Adventure|:heavy_check_mark::warning:|Sprite issues while climbing. Will be fixed in 1.1.0|
 |Chase H.Q.|:x:|Street Tiles have a repeating glitch pattern. Will be fixed in 1.1.0|
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
@@ -90,7 +90,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
 |George Foreman's KO Boxing|:heavy_check_mark:||
-|Golf|:x:|Numbers will display incorrectly and the ball will act erratic in flight|
+|Golf|:x:|Numbers will display incorrectly and the ball will act erratic in flight. Will be fixed in 1.1.0|
 |Gremlins 2: The New Batch|:heavy_check_mark:||
 |Heiankyu Alien|:heavy_check_mark:||
 |High Stakes Gambling|:heavy_check_mark:||
@@ -171,13 +171,13 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Shanghai|:heavy_check_mark:||
 |Samurai Showdown|:x:| Many glitches, especially on status bars. Will be fixed in 1.1.0.|
 |Shaq Fu|:heavy_check_mark:||
-|Smurfs, The|:heavy_check_mark::warning:|Minor flickering lines|
+|Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
 |Solitaire FunPak|:heavy_check_mark:||
 |Spider-Man and the X-Men in Arcade's Revenge|:heavy_check_mark:||
 |Spot: The Cool Adventure|:heavy_check_mark:||
-|Spot: The Video Game|:heavy_check_mark::warning:| Can't see game mode selector, game works fine|
+|Spot: The Video Game|:heavy_check_mark:||
 |Star Wars (Capcom)|:heavy_check_mark:||
 |Star Wars: The Empire Strikes Back|:heavy_check_mark:||
 |Stargate|:heavy_check_mark:||
