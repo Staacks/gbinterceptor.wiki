@@ -38,3 +38,7 @@ You are probably viewing the image in the selfie-preview of a video call softwar
 <summary><b>My Game Boy does not start and there is a buzzing sound from the speaker</b></summary>
 This has been observed for low batteries in combination with games that use a BA6129 supervisor chip. These are "Ultima Runes of Virtue II", "Top ranking tennis" and some copies of Zelda and Mario 2. The supervisor chip seems to oscillate between its "Game Boy running" and "Voltage too low to run" state. It is not entirely clear how the Interceptor influences this, but the issue is resolved by replacing the batteries with fresh ones. (See <a href="https://github.com/Staacks/gbinterceptor/issues/9#issuecomment-1384529161">this comment</a> and the following tests and discussion for details.)
 </details>
+<details>
+<summary><b>Semi-transparent objects in the game randomly disappear and reappear</b></summary>
+If they appear semi-transparent on the original Game Boy, then they are actually flickering very fast. Because of the lower framerate the Interceptor will randomly pick up frames in which the flickering object is visible or not visible, making them disappear for a few frames and reappearing again. In this case, you should enable frame blending by pressing the mode button twice. This will mix the internally rendered frames which should result in a similar semitransparent effect as on the original screen.
+</details>
