@@ -47,7 +47,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Baseball|:heavy_check_mark:||
 |Bases Loaded|:heavy_check_mark:||
 |Batman: Return of the Joker|:heavy_check_mark:||
-|Batman: The Animated Series|:heavy_check_mark::warning:|Rolling black bars on cut scenes between levels|
+|Batman: The Animated Series|:heavy_check_mark::warning:|Glitchy cut scene text between levels|
 |Battle Arena Toshinden|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
 |Battletoads|:x:|Heavy distortion, will be fixed in 1.1.0|
