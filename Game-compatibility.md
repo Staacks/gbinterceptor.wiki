@@ -187,7 +187,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Super Mario Land 2 - Six Golden Coins|:heavy_check_mark:||
 |Super Off Road|:heavy_check_mark:||
 |Super R.C. Pro-Am|:heavy_check_mark:||
-|Super Scrabble|:x:|Letters and pieces don't correctly display|
+|Super Scrabble|:x:|Letters and pieces don't display correctly. The reason is that uninitialized RAM is used to seed the random number generator. This is not visible to the Interceptor and it is used to directly write letter tiles to VRAM. This might be unfixable.|
 |T2: The Arcade Game|:heavy_check_mark:||
 |Tasmania Story|:heavy_check_mark:||
 |Tecmo Bowl|:heavy_check_mark:||
