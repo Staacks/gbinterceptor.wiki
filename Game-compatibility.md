@@ -175,6 +175,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
 |Solitaire FunPak|:heavy_check_mark:||
+|Solomon's Club|:heavy_check_mark::warning:|Minor glitches like key not vanishing after collection and wrong numbers. Will be fixed in 1.1.0|
 |Spider-Man and the X-Men in Arcade's Revenge|:heavy_check_mark:||
 |Spot: The Cool Adventure|:heavy_check_mark:||
 |Spot: The Video Game|:heavy_check_mark:||
