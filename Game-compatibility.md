@@ -57,7 +57,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
 |Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. Will be fixed in 1.1.0.|
-|Bubble Bobble|:heavy_check_mark:||
+|Bubble Bobble|:heavy_check_mark::warning:|Flickering based transparency effects lead to alternating visibility at the Interceptor's frame rate. In this game, bubbles are rendered in alternating halves. Enable frame blending to reduce (but not entirely) solve this problem.|
 |Bubble Bobble Part 2|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
