@@ -198,7 +198,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Tetris Attack|:heavy_check_mark:||
 |Tetris 2|:x:|Screen mostly invisible. Will be fixed in 1.1.0|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
-|Tiny Toon Adventures: Babs' Big Break|:x:|Will randomly crash toward the end of the first level|
+|Tiny Toon Adventures: Babs' Big Break|:x:|Will randomly crash toward the end of the first level. Will be fixed in 1.1.0|
 |Tom & Jerry - Frantic Antics|:heavy_check_mark:||
 |Ultima: Runes of Virtue|:heavy_check_mark:||
 |Ultima: Runes of Virtue II|:heavy_check_mark:||
