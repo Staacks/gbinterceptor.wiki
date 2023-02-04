@@ -100,7 +100,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |InfoGenius Productivity Pak: Spell Checker and Calculator|:heavy_check_mark:||
 |Ishido: The Way of Stones|:heavy_check_mark:||
 |James Bond 007|:heavy_check_mark:||
-|Jeopardy! Teen Tournament|:x:|A lot of screen flickering and distortion|
+|Jeopardy! Teen Tournament|:heavy_check_mark::warning:|Significant flickering and some distortion|
 |Joe & Mac|:heavy_check_mark:||
 |Judge Dredd|:heavy_check_mark:||
 |Jungle Strike|:heavy_check_mark:||
