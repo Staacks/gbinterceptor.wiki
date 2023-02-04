@@ -76,7 +76,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Double Dragon|:heavy_check_mark:|Only 1P mode tested|
 |Double Dragon 3: The Arcade Game|:heavy_check_mark:|Only 1P mode tested|
 |Double Dragon II|:heavy_check_mark:|Only 1P mode tested|
-|Dr. Franken|:x:|Immediate crash|
+|Dr. Franken|:x:|Immediate crash. Will be fixed in version 1.1.0|
 |Dr. Mario|:x:|Level layout is messed up when starting the game. This is due to direct randomization from the div register and not fixable until the Intercept can emulate the div register perfectly.|
 |Dragon Warrior|:heavy_check_mark::rainbow:||
 |Duck Tales|:heavy_check_mark:||
