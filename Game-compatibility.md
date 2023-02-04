@@ -38,9 +38,9 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Adventure Island 2: Aliens in Paradise|:heavy_check_mark:||
 |Adventures of Rocky and Bullwinkle and Friends, The|:heavy_check_mark:||
 |Adventures of Lolo|:heavy_check_mark::warning:|Some cutscenes do not play properly on DMG.|
-|Alien vs. Predator|:x:|Crash after title screen. This game does not do an immediate return after a DMA transfer, but continues to run from RAM for a while. Will be fixed in 1.1.0.|
+|Alien vs. Predator|:heavy_check_mark:|Requires version 1.1.0.|
 |Alleyway|:heavy_check_mark:||
-|Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:/:x:| Tile glitches in Defender, Joust seems ok. Will be fixed in 1.1.0.|
+|Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:|Requires version 1.1.0.|
 |Asteroids|:heavy_check_mark:||
 |Balloon Kid|:heavy_check_mark::warning:|Balloon kid and other characters do not display correctly on GBC|
 |Bart Simpson Escape from Camp Deadly|:heavy_check_mark:||
@@ -50,13 +50,13 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Batman: The Animated Series|:heavy_check_mark::warning:|Glitchy cut scene text between levels|
 |Battle Arena Toshinden|:heavy_check_mark:||
 |Battle Bull|:heavy_check_mark:||
-|Battletoads|:x:|Heavy distortion, will be fixed in 1.1.0|
-|Battletoads & Double Dragon|:x:| Heavy distortion, will be fixed in 1.1.0|
-|Battletoads in Ragnarok's World|:x:| Heavy distortion, will be fixed in 1.1.0|
+|Battletoads|:heavy_check_mark:|Requires version 1.1.0.|
+|Battletoads & Double Dragon|:heavy_check_mark:|Requires version 1.1.0.|
+|Battletoads in Ragnarok's World|:heavy_check_mark:|Requires version 1.1.0.|
 |Blades of Steel|:heavy_check_mark:||
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
-|Bonk's Adventure|:x:| Sprite glitches, because the flipped state of sprites is set by bitmasking the gamepad input. Will be fixed in 1.1.0.|
+|Bonk's Adventure|:heavy_check_mark:|Requires version 1.1.0.|
 |Bubble Bobble|:heavy_check_mark::warning:|Flickering based transparency effects lead to alternating visibility at the Interceptor's frame rate. In this game, bubbles are rendered in alternating halves. Enable frame blending to reduce (but not entirely) solve this problem.|
 |Bubble Bobble Part 2|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
@@ -65,8 +65,8 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bust-A-Move 2: Arcade Edition|:heavy_check_mark::warning:|Bonus score can some times display as hex code|
 |Castlevania II: Belmont's Revenge|:heavy_check_mark:||
 |Castlevania Legends|:heavy_check_mark:||
-|Castlevania: The Adventure|:heavy_check_mark::warning:|Sprite issues while climbing. Will be fixed in 1.1.0|
-|Chase H.Q.|:x:|Street Tiles have a repeating glitch pattern. Will be fixed in 1.1.0|
+|Castlevania: The Adventure|:heavy_check_mark:|Requires version 1.1.0.|
+|Chase H.Q.|:heavy_check_mark:|Requires version 1.1.0.|
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
 |Donkey Kong|:heavy_check_mark:||
@@ -76,21 +76,21 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Double Dragon|:heavy_check_mark:|Only 1P mode tested|
 |Double Dragon 3: The Arcade Game|:heavy_check_mark:|Only 1P mode tested|
 |Double Dragon II|:heavy_check_mark:|Only 1P mode tested|
-|Dr. Franken|:x:|Immediate crash. Will be fixed in version 1.1.0|
+|Dr. Franken|:heavy_check_mark:|Requires version 1.1.0.|
 |Dr. Mario|:x:|Level layout is messed up when starting the game. This is due to direct randomization from the div register and not fixable until the Intercept can emulate the div register perfectly.|
 |Dragon Warrior|:heavy_check_mark::rainbow:||
 |Duck Tales|:heavy_check_mark:||
 |F-1 Race|:heavy_check_mark:||
-|Fighting Simulator|:x:| Sprite glitches, probably because the flipped state of sprites is set by bitmasking the gamepad input. A game-specific fix might be possible. Will be fixed in 1.1.0.|
+|Fighting Simulator|:heavy_check_mark:|Requires version 1.1.0.|
 |Final Fantasy Adventure / Seiken Densetsu: Final Fantasy Gaiden / Mystic Quest|:heavy_check_mark:||
 |Final Fantasy Legend II|:heavy_check_mark:||
 |Final Fantasy Legend III|:heavy_check_mark:||
 |Final Fantasy Legend, The|:heavy_check_mark:||
 |Flash, The|:heavy_check_mark:||
-|Fortified Zone|:heavy_check_mark:| Interceptor needs at least firmware 1.0.2, title animation looks a bit glitchy|
+|Fortified Zone|:heavy_check_mark:|Title animation looks a bit glitchy|
 |Gargoyle's Quest|:heavy_check_mark:||
 |George Foreman's KO Boxing|:heavy_check_mark:||
-|Golf|:x:|Numbers will display incorrectly and the ball will act erratic in flight. Will be fixed in 1.1.0|
+|Golf|:heavy_check_mark:|Requires version 1.1.0.|
 |Gremlins 2: The New Batch|:heavy_check_mark:||
 |Heiankyu Alien|:heavy_check_mark:||
 |High Stakes Gambling|:heavy_check_mark:||
@@ -108,10 +108,10 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Ken Griffey Jr. Presents Major League Baseball|:heavy_check_mark:||
 |Kid Dracula|:heavy_check_mark::warning:|Inventory screen only flahes quickly on the Game Boy Pocket|
 |Kid Icarus: Of Myths and Monsters|:heavy_check_mark:||
-|Killer Instinct|:x:|Crashes shortly after match starts. Will be fixed in 1.1.0|
+|Killer Instinct|:heavy_check_mark:|Requires version 1.1.0.|
 |Kirby's Dream Land|:heavy_check_mark:||
-|Kirby's Dream Land 2|:x:|Scrolling horizontal scanline in middle of screen. Will be fixed in 1.1.0|
-|Kirby's Pinball Land|:heavy_check_mark:/:x:|On the GBP it only refreshes occassionally when switching screens|
+|Kirby's Dream Land 2|:heavy_check_mark:|Requires version 1.1.0.|
+|Kirby's Pinball Land|:heavy_check_mark:|Requires version 1.1.0.|
 |Klax|:heavy_check_mark:||
 |Legend of Zelda - Link's Awakening|:heavy_check_mark:||
 |Lion King, The|:heavy_check_mark:||
@@ -169,13 +169,13 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Rockman World 5|:heavy_check_mark:||
 |Sagaia|:heavy_check_mark:| (Short test, no known issues)|
 |Shanghai|:heavy_check_mark:||
-|Samurai Showdown|:x:| Many glitches, especially on status bars. Will be fixed in 1.1.0.|
+|Samurai Showdown|:heavy_check_mark:|Requires version 1.1.0.|
 |Shaq Fu|:heavy_check_mark:||
 |Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
 |Solitaire FunPak|:heavy_check_mark:||
-|Solomon's Club|:heavy_check_mark::warning:|Minor glitches like key not vanishing after collection and wrong numbers. Will be fixed in 1.1.0|
+|Solomon's Club|:heavy_check_mark:|Requires version 1.1.0.|
 |Spider-Man and the X-Men in Arcade's Revenge|:heavy_check_mark:||
 |Spot: The Cool Adventure|:heavy_check_mark:||
 |Spot: The Video Game|:heavy_check_mark:||
@@ -191,14 +191,14 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |T2: The Arcade Game|:heavy_check_mark:||
 |Tasmania Story|:heavy_check_mark:||
 |Tecmo Bowl|:heavy_check_mark:||
-|Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:x:| Heavy shifting of background. Will be fixed in 1.1.0.|
+|Teenage Mutant Ninja Turtles - Fall of the Foot Clan|:heavy_check_mark:|Requires version 1.1.0.|
 |Tennis|:heavy_check_mark:||
 |Terminator 2: Judgment Day|:heavy_check_mark:||
 |Tetris|:heavy_check_mark::warning:| Garbage stack blocks have different design in mode B; garbage stack replaced by zeros in two-player mode if other Game Boy started the game, only different design if the Game Boy with the Interceptor started the game|
 |Tetris Attack|:heavy_check_mark:||
-|Tetris 2|:x:|Screen mostly invisible. Will be fixed in 1.1.0|
+|Tetris 2|:heavy_check_mark:|Requires version 1.1.0.|
 |Tiny Toon Adventures 2 - Montana's Movie Madness|:heavy_check_mark:||
-|Tiny Toon Adventures: Babs' Big Break|:x:|Will randomly crash toward the end of the first level. Will be fixed in 1.1.0|
+|Tiny Toon Adventures: Babs' Big Break|:heavy_check_mark:|Requires version 1.1.0.|
 |Tom & Jerry - Frantic Antics|:heavy_check_mark:||
 |Ultima: Runes of Virtue|:heavy_check_mark:||
 |Ultima: Runes of Virtue II|:heavy_check_mark:||
