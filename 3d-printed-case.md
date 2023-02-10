@@ -1,3 +1,11 @@
+**This is the original design. It might be worth checking improved versions from the community:**
+* [Another GB Interceptor case by pkerga](https://www.thingiverse.com/thing:5844039) (better access to on/off button, better LED visibility, M2 screws, adapts to GBC)
+* [3d-printed shell for 1.6mm PCB on printables.com](https://www.printables.com/de/model/371833-gb-interceptor-shell-for-16mm-pcb) by @remy (thinner bottom to work with 1.6mm PCBs instead of the usual 1mm)
+
+***
+
+**Instructions**
+
 For this cartridge you will need a 3d printer and the following items:
 * Three M2.5x4 skrews with a flat head
 * Three heat-set inserts with the measures M2.5x4x3.5 (that is a M2.5 thread with a length of 4mm and an outer diameter of 3.5mm)
