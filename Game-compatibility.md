@@ -155,6 +155,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Popeye 2|:heavy_check_mark:||
 |Primal Rage|:heavy_check_mark:||
 |Q Billion|:heavy_check_mark:||
+|Prehistorik Man|:x:|Heavy glitches while overlay text is shown. This is not fixable as the Interceptor cannot offer intraline precision rendering while USB communication is done on the same core. Other smaller glitches will be fixed in version 1.1.1|
 |Qix|:heavy_check_mark:||
 |R-Type DX|:heavy_check_mark::rainbow:||
 |Radar Mission|:heavy_check_mark:||
