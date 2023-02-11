@@ -180,6 +180,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Spider-Man and the X-Men in Arcade's Revenge|:heavy_check_mark:||
 |Spot: The Cool Adventure|:heavy_check_mark:||
 |Spot: The Video Game|:heavy_check_mark:||
+|Star Trek - 25th Anniversary|:heavy_check_mark:||
 |Star Wars (Capcom)|:heavy_check_mark:||
 |Star Wars: The Empire Strikes Back|:heavy_check_mark:||
 |Stargate|:heavy_check_mark:||
