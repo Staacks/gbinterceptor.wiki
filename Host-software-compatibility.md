@@ -23,6 +23,7 @@ It seems like every single software is happy to accept the GB Interceptor. Of co
 |--------|:------:|-----|
 |Face Time|:heavy_check_mark::warning:| See remark below|
 |OBS|:heavy_check_mark::warning:| See remark below|
+|Photo Booth|:heavy_check_mark::warning:| See remark below|
 |VLC|:heavy_check_mark::warning:| See remark below|
 
 Works on MacOS since Interceptor firmware 1.0.1. This has been successfully tested on a MacBook Pro with Intel CPU and Ventura 13.1. Unfortunately, the **image is distorted and green on an M2 Macbook Air** and I suspect that it is a bug in the driver for Apple CPUs, probably related to the Interceptors NV12 color format as other cameras work. Also see [#1](https://github.com/Staacks/gbinterceptor/issues/1)
