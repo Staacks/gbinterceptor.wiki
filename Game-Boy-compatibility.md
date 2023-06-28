@@ -11,6 +11,7 @@ Following Game Boy models have been confirmed to work. Note that this is often b
 |Game Boy Player for GameCube|:heavy_check_mark:||
 |Game Boy Pocket|:heavy_check_mark:||
 |Super Game Boy|:heavy_check_mark:||
+|Super Game Boy 2|:heavy_check_mark:||
 
 # Third party devices
 |Model|Status|Note|
