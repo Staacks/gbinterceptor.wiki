@@ -1,6 +1,11 @@
-Only classical games are supported. The following games and special cartridges have been tested.
+General compatibility:
+* Only classical grayscale games are supported.
+* Game Boy Color games are not supported.
+* Hybrid games that support both are only supported when they run in classical mode, for example on an original Game Boy (DMG) or a Game Boy Pocket.
 
-Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray Six](https://twitter.com/SixNinjaFists) and [CatHouse Games](https://twitter.com/CatHouseGames) for their epic testing! (I still have to catch up with their lists.)
+Below is a list of games and special cartridges that have been tested.
+
+Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray Six](https://twitter.com/SixNinjaFists) and [CatHouse Games](https://twitter.com/CatHouseGames) for their epic testing!
 
 # Symbols used in the list
 
