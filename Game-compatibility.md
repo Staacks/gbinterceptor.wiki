@@ -153,6 +153,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Operation C|:heavy_check_mark:||
 |Pac-Man|:heavy_check_mark:||
 |Paperboy|:heavy_check_mark:||
+|Pocket Bomberman|:heavy_check_mark::rainbow:||
 |Pokemon Blue Edition|:heavy_check_mark:||
 |Pokemon Pinball|:heavy_check_mark::rainbow:||
 |Pokemon Red Edition|:heavy_check_mark:||
