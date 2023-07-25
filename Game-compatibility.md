@@ -45,6 +45,9 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Adventures of Lolo|:heavy_check_mark::warning:|Some cutscenes do not play properly on DMG.|
 |Alien vs. Predator|:heavy_check_mark:|Requires version 1.1.0.|
 |Alleyway|:heavy_check_mark:||
+|Amazing Spider-Man, The|:heavy_check_mark:||
+|Amazing Spider-Man 2, The|:heavy_check_mark:||
+|Amazing Spider-Man 3, The - Invasion of the Spider Slayers|:heavy_check_mark:||
 |Arcade Classic No.4 - Defender & Joust|:heavy_check_mark:|Requires version 1.1.0.|
 |Asteroids|:heavy_check_mark:||
 |Balloon Kid|:heavy_check_mark::warning:|Balloon kid and other characters do not display correctly on GBC|
@@ -58,6 +61,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Battletoads|:heavy_check_mark:|Requires version 1.1.0.|
 |Battletoads & Double Dragon|:heavy_check_mark:|Requires version 1.1.0.|
 |Battletoads in Ragnarok's World|:heavy_check_mark:|Requires version 1.1.0.|
+|Bionic Commando|:heavy_check_mark:||
 |Blades of Steel|:heavy_check_mark:||
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
@@ -74,6 +78,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Chase H.Q.|:heavy_check_mark:|Requires version 1.1.0.|
 |Daedalian Opus|:heavy_check_mark:||
 |Darkwing Duck|:heavy_check_mark:||
+|Desert Strike - Return to the Gulf|:heavy_check_mark:||
 |Donkey Kong|:heavy_check_mark:||
 |Donkey Kong Land|:heavy_check_mark:||
 |Donkey Kong Land II|:heavy_check_mark:||
@@ -93,6 +98,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Final Fantasy Legend, The|:heavy_check_mark:||
 |Flash, The|:heavy_check_mark:||
 |Fortified Zone|:heavy_check_mark:|Title animation looks a bit glitchy|
+|Game Boy Gallery - 5 Games in 1|:heavy_check_mark:||
 |Gargoyle's Quest|:heavy_check_mark:||
 |George Foreman's KO Boxing|:heavy_check_mark:||
 |Golf|:heavy_check_mark:|Requires version 1.1.0.|
@@ -178,6 +184,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Shanghai|:heavy_check_mark:||
 |Samurai Showdown|:heavy_check_mark:|Requires version 1.1.0.|
 |Shaq Fu|:heavy_check_mark:||
+|Simpsons, The - Bart vs. Juggernauts|:heavy_check_mark:||
 |Smurfs, The|:heavy_check_mark:||
 |Snow Bros.|:heavy_check_mark:||
 |Solar Striker|:heavy_check_mark:||
@@ -187,7 +194,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Spot: The Cool Adventure|:heavy_check_mark:||
 |Spot: The Video Game|:heavy_check_mark:||
 |Star Trek - 25th Anniversary|:heavy_check_mark:||
-|Star Wars (Capcom)|:heavy_check_mark:||
+|Star Wars|:heavy_check_mark:||
 |Star Wars: The Empire Strikes Back|:heavy_check_mark:||
 |Stargate|:heavy_check_mark:||
 |Street Fighter II|:heavy_check_mark:||
@@ -213,8 +220,9 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Ultra Golf|:heavy_check_mark:||
 |Wario Land II|:heavy_check_mark:||
 |Wario Land: Super Mario Land 3|:heavy_check_mark:||
+|Wave Race|:heavy_check_mark:||
 |WWF Superstars|:heavy_check_mark:||
 |WWF Superstars II|:heavy_check_mark:||
-|Yoshi|:heavy_check_mark:||
+|Yoshi / Mario & Yoshi / Yoshi no Tamago|:heavy_check_mark:||
 |Yoshi's Cookie|:heavy_check_mark:||
 |Zoop|:heavy_check_mark:||
