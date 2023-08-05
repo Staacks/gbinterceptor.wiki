@@ -66,7 +66,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Bo Jackson|:heavy_check_mark:||
 |Bomberman GB|:heavy_check_mark:||
 |Bonk's Adventure|:heavy_check_mark:|Requires version 1.1.0.|
-|Bubble Bobble|:heavy_check_mark::warning:|Flickering based transparency effects lead to alternating visibility at the Interceptor's frame rate. In this game, bubbles are rendered in alternating halves. Enable frame blending to reduce (but not entirely) solve this problem.|
+|Bubble Bobble|:heavy_check_mark::warning:|Flickering based transparency effects do not work well on modern screens. Make sure to use version v1.2.0 with improved frame blending or even 60fps mode.|
 |Bubble Bobble Part 2|:heavy_check_mark:||
 |Bubble Ghost|:heavy_check_mark:||
 |Bugs Bunny Crazy Castle|:heavy_check_mark:||
