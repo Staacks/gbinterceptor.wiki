@@ -1,6 +1,7 @@
 **This is the original design. It might be worth checking improved versions from the community:**
 * [Another GB Interceptor case by pkerga](https://www.thingiverse.com/thing:5844039) (better access to on/off button, better LED visibility, M2 screws, adapts to GBC)
 * [3d-printed shell for 1.6mm PCB on printables.com](https://www.printables.com/de/model/371833-gb-interceptor-shell-for-16mm-pcb) by @remy (thinner bottom to work with 1.6mm PCBs instead of the usual 1mm)
+* [GB Interceptor case by LUC4R4T0R](https://www.printables.com/de/model/685226-gb-interceptor-case) Improved version based on AngryHelder's variant of the original 3d-printed case
 
 ***
 
