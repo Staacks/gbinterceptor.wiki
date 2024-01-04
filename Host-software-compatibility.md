@@ -3,6 +3,7 @@ USB video class devices are supported when the Android device supports USB OTG (
 
 |Software|Status|Note|
 |--------|:------:|-----|
+|nExt Camera - USB (pl.nextcamera)|:heavy_check_mark:||
 |USB Camera (com.shenyaocn.android.usbcamera)|:heavy_check_mark:||
 |USB Camera Viewer (com.homesoft.usb.camera)|:x:| Works, but introduces some unexpected colors.|
 |USB OTG camera, Endoscope app (net.usb.usby)|:heavy_check_mark:|Working since firmware 1.2.0|
