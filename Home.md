@@ -15,5 +15,6 @@
 
 # More
 * [[Troubleshooting]]
+* [[About lag and receiving lossless 60fps]]
 
 <a href="https://www.buymeacoffee.com/there.oughta.be" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="47" width="174" ></a>
