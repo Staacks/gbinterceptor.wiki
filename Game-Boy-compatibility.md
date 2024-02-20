@@ -17,4 +17,5 @@ Following Game Boy models have been confirmed to work. Note that this is often b
 |Model|Status|Note|
 |--|:--:|--|
 |Analogue Pocket|:x:| See [#2](https://github.com/Staacks/gbinterceptor/issues/2)|
+|FPGBC KIT|:x:| Funnyplaying FPGA kit, see [#27]|
 |GB Boy Colour|:x:| Game runs and Interceptor stays active, but there are heavy graphics glitches|
