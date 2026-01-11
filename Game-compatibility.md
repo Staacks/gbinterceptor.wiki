@@ -163,7 +163,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Pokemon Blue Edition|:heavy_check_mark:||
 |Pokemon Pinball|:heavy_check_mark::rainbow:||
 |Pokemon Red Edition|:heavy_check_mark:||
-|Pokemon Yellow Edition|:heavy_check_mark:||
+|Pokemon Yellow Edition|:heavy_check_mark::rainbow::warning:|The Japanese version works fine, but other versions are enhanced for the Game Boy Color, so these will work on grayscale systems only, but not on a Game Boy Color.|
 |Popeye 2|:heavy_check_mark:||
 |Primal Rage|:heavy_check_mark:||
 |Q Billion|:heavy_check_mark:||
