@@ -124,6 +124,7 @@ Many thanks to [Megabusterretro](https://github.com/Megabusterretro), [Joe Ray S
 |Kirby's Dream Land 2|:heavy_check_mark:|Requires version 1.1.0.|
 |Kirby's Pinball Land|:heavy_check_mark:|Requires version 1.1.0.|
 |Klax|:heavy_check_mark:||
+|Koro Dice|:heavy_check_mark::warning:|Single player fine, 2 Player has problems (see [#41](https://github.com/Staacks/gbinterceptor/issues/41)) |
 |Legend of Zelda - Link's Awakening|:heavy_check_mark:||
 |Lion King, The|:heavy_check_mark:||
 |Loops|:heavy_check_mark:||
